@@ -2,7 +2,7 @@
 The objective is to identify demographic characteristics associated with landscaping spending and determine which combinations of age and income may represent promising customer segments.
 
 Title:
-Analyzing Household Age and Income as Predictors of Landscaping Expenditures: Evidence from the 2025 Consumer Expenditure Survey 
+Analyzing Household Age and Income as Predictors of Landscaping Expenditures
 
 Abstract:
 This study examines the relationship between household age, income, and landscaping-related expenditures using data from the U.S. Bureau of Labor Statistics Consumer Expenditure Survey. The objective is to identify demographic characteristics associated with landscaping spending and determine which combinations of age and income may represent promising customer segments. 
