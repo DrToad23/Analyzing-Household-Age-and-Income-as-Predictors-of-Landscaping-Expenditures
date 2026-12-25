@@ -1,17 +1,17 @@
 # Analyzing-Household-Age-and-Income-as-Predictors-of-Landscaping-Expenditures
 The objective is to identify demographic characteristics associated with landscaping spending and determine which combinations of age and income may represent promising customer segments.
 
-Title 
+Title:
 Analyzing Household Age and Income as Predictors of Landscaping Expenditures: Evidence from the 2025 Consumer Expenditure Survey 
 
-Abstract 
+Abstract:
 This study examines the relationship between household age, income, and landscaping-related expenditures using data from the U.S. Bureau of Labor Statistics Consumer Expenditure Survey. The objective is to identify demographic characteristics associated with landscaping spending and determine which combinations of age and income may represent promising customer segments. 
 
 Using household demographic information and expenditure records, a multiple linear regression model was developed to evaluate the individual and combined effects of age and household income. An interaction term was included to investigate whether the relationship between income and landscaping expenditures changes across age groups. The interaction model was statistically significant (p < 0.001), with the age-by-income interaction also statistically significant (p = 0.000292). The model explained approximately 1.8% of the variation in reported expenditures. 
 
 The findings suggest that the relationship between household income and landscaping expenditures varies with age. Demographic group comparisons also identified several age-and-income combinations with relatively high average spending. These results provide preliminary insight into potential landscaping customer segments while highlighting the limitations of using demographic characteristics alone to predict household spending. 
 
-Conclusion 
+Conclusion: 
 The results indicate that household age and income have a statistically significant relationship with landscaping-related expenditures, particularly when their interaction is considered. The interaction regression model performed significantly better than the original model without an interaction term (p = 0.000292). This suggests that household income does not have a uniform relationship with landscaping spending across all age groups. 
 
 The demographic analysis identified households aged 55–64 with incomes above $150,000 as a potentially attractive customer segment. This group contained 118 households, reported average spending of $89.70, and had an average expenditure of approximately $557 among households reporting positive spending. Households aged 75 and older with incomes above $150,000 had the highest observed average spending, although this result was based on a much smaller group of 15 households. 
